@@ -1,0 +1,72 @@
+{
+  "book_id": "postwar-existentialist-urban-realism-class-struggle",
+  "title": "The Convulsing Gut of the World",
+  "tagline": "In the silence of a postwar city, a man takes a job guarding a mysterious warehouse, forcing him to confront the hollow cost of survival and the fraying line between dignity and despair.",
+  "target_words": 68477,
+  "actual_words": 68477,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Alienation of Labor",
+    "The Search for Dignity in Survival",
+    "The Haunting Silence of Postwar Life",
+    "The Moral Compromise of Necessity"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Silence of the Machines",
+      "words": 6225
+    },
+    {
+      "ch": 2,
+      "title": "A Circuit of the Perimeter",
+      "words": 6225
+    },
+    {
+      "ch": 3,
+      "title": "A Cell of One's Own",
+      "words": 6225
+    },
+    {
+      "ch": 4,
+      "title": "The Velvet Pressure of Silence",
+      "words": 6225
+    },
+    {
+      "ch": 5,
+      "title": "The Scream That Wasn't a Person",
+      "words": 6225
+    },
+    {
+      "ch": 6,
+      "title": "Through the Gullet of Lost Time",
+      "words": 6225
+    },
+    {
+      "ch": 7,
+      "title": "The Convulsing Gut of the World",
+      "words": 6225
+    },
+    {
+      "ch": 8,
+      "title": "A Sigh of Rust and Ozone",
+      "words": 6225
+    },
+    {
+      "ch": 9,
+      "title": "The World's Exposed Nerve",
+      "words": 6225
+    },
+    {
+      "ch": 10,
+      "title": "An Accounting in Greasy Rain",
+      "words": 6225
+    },
+    {
+      "ch": 11,
+      "title": "The Testimony of an Empty Hand",
+      "words": 6225
+    }
+  ]
+}
